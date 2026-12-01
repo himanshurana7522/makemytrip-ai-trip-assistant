@@ -1,4 +1,3 @@
-
 # MakeMyTrip AI Trip Assistant
 ### Trust-Aware Personalised Trip Assistant
 
@@ -11,7 +10,6 @@ An AI-powered travel planning product concept focused on personalised itinerarie
 ## Project Documentation
 
 - [Read the Full Product Case Study — Google Docs](https://docs.google.com/document/d/10wBU4fnBjpFu6ONAECIEa7WcDkCtbm5vOI2vWTv-dR0/edit?usp=sharing)
-- [View Original Product Management Assignment (PDF)](09-evidence/MakeMyTrip-Product-Assignment.pdf)
 - [View Supporting Evidence](09-evidence/)
 
 ## 1. Project Overview
@@ -151,17 +149,15 @@ makemytrip-ai-trip-assistant/
 │
 ├── 09-evidence/
 │   ├── README.md
-│   ├── MakeMyTrip-Product-Assignment.pdf
-│   ├── prototype-home.png
-│   ├── generated-itinerary.png
-│   └── saved-itinerary.png
+│   ├── iitr_pm_2603185_Score_Report.pdf
+│   └── prototype screenshots
 │
 └── README.md
 ```
 
 ## 9. Supporting Evidence
 
-See the [`09-evidence`](09-evidence/) folder for the original assignment and selected prototype screenshots.
+See the [09-evidence](09-evidence/) folder for the programme score report and selected prototype screenshots.
 
 ## 10. Limitations and Next Steps
 
