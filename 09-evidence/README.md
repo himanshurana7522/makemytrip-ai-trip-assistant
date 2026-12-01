@@ -1,14 +1,12 @@
+# Supporting Project Materials
 
-# Project Evidence
+This folder contains selected supporting materials for the MakeMyTrip AI Trip Assistant project.
 
-This folder contains selected supporting materials for the MakeMyTrip AI Trip Assistant product management assignment.
+## Included
 
-## Evidence Included
-
-- Original product management assignment document.
+- IIT Roorkee programme score report.
 - Selected prototype screenshots.
-- Selected Airtable research and automation screenshots.
 
-These materials provide supporting context for the product research, prototype, evaluation and automation documented in this repository.
+The full product case study is maintained in [Google Docs](https://docs.google.com/document/d/10wBU4fnBjpFu6ONAECIEa7WcDkCtbm5vOI2vWTv-dR0/edit?usp=sharing).
 
-**Note:** The project is an independent educational prototype and is not an official MakeMyTrip product.
+The original assignment PDF is not duplicated here.
