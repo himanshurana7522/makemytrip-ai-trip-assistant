@@ -1,7 +1,7 @@
 # MakeMyTrip AI Trip Assistant
 ### Trust-Aware Personalised Trip Assistant
 
-An AI-powered travel planning product concept focused on personalised itineraries, budget awareness and transparent recommendations.
+An AI-powered travel planning product concept focused on personalised itineraries, budget awareness and transparent recommendations. The IIT Roorkee AI Product Management assignment was completed with a score of **8.2**.
 
 > An independent educational product management prototype created as part of the AI Product Management programme at iHub DivyaSampark, IIT Roorkee. This is not an official MakeMyTrip product.
 
@@ -181,6 +181,7 @@ The work did not include:
 
 ## Project Information
 
+**IIT Roorkee assignment result:** 8.2  
 **Project:** MakeMyTrip AI Trip Assistant  
 **Category:** AI Product Management  
 **Programme Context:** iHub DivyaSampark, IIT Roorkee  
