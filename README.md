@@ -22,7 +22,7 @@ This project explores how an AI-powered assistant can simplify that process by g
 
 ## 2. Product Links
 
-- **[Open AI Prototype](https://ai.studio/apps/57b05f42-d6c8-4c21-8d47-850be9142762)**
+- **[Open AI Prototype](https://ai.studio/apps/57b05f42-d6c8-4c21-8d47-850be9142762?fullscreenApplet=true)**
 - **[View Airtable Product Research and Automation](https://airtable.com/appPtJLboilg3XaVc/shrZtyev2M2jwlcRi)**
 
 ## 3. Product Management Process
